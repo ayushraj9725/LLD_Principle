@@ -1,4 +1,4 @@
-package DesignPattern.PaymentSystem.BetterCode;
+package DesignPattern.Behavioral.StrategyDesignPattern.PaymentSystem.BetterCode;
 
 public class CreditCardPay implements PayStrategy{
     @Override

@@ -1,4 +1,4 @@
-package DesignPattern.PaymentSystem.ProblematicCode;
+package DesignPattern.Behavioral.StrategyDesignPattern.PaymentSystem.ProblematicCode;
 
 public class UPIPay {
 
